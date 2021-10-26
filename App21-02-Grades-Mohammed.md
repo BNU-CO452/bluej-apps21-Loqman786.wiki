@@ -80,7 +80,8 @@ The text file should be stored in the repository, and a link to that file added 
 
 <em>To be added by the student</em>
 
-[Link to the Terminal Window Tests Stage 1]()     
+![Link to the image Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test01.png)  
+[link to terminal window test stage 2](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test01.txt) 
 ![Link to the image Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test2.1.png)
 [link to terminal window Tests stage 2](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test2_2.txt)
 
