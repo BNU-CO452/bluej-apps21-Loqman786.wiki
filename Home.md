@@ -4,7 +4,7 @@
 ## Course: Software Engineering
 Links to Wiki pages.
 
-##CO452 Lesson : (Tuesday 1:00pm Nicholas Day)
+## CO452 Lesson : (Tuesday 1:00pm Nicholas Day)
 1. [App21-01-Enrollments]()
 2. [App21-02-Grades]()
 3. [App21-03-Products]()
