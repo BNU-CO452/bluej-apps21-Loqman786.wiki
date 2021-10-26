@@ -6,7 +6,7 @@ Links to Wiki pages.
 
 ## CO452 Lesson : (Tuesday 1:00pm Nicholas Day)
 1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-Loqman786/wiki/App21-01-Enrolments-Mohammed)
-2. [App21-02-Grades]()
+2. [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-Loqman786/wiki/App21-02-Products-Mohammed)
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
 5. [App21-05-Songs]()
