@@ -42,11 +42,11 @@ Marks are always whole numbers and they can be converted into grades using the f
 2. Print out an enrolment list for a course.
 
 ## Design
-*Here are my tests files and images*
+*Here are my evidence for my advanced requirments*
 
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 
-![](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/advance%20requirments%20image.png
+![Advanced requirements image](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/advance%20requirments%20image.png
 
 
 ## Testing Stage 1
