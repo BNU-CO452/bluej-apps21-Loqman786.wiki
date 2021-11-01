@@ -83,7 +83,7 @@ The text file should be stored in the repository, and a link to that file added 
 ![Link to the image Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test01.png)  
 [link to terminal window test stage 1](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test%202.txt.txt) 
 ![Link to the image Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test%202.png)
-[link to terminal window Tests stage 2](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test2_2.txt)
+[link to terminal window Tests stage 2](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/test%202.txt.txt)
 
 ## Real Marking System
 ![BNU-CMS](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/bnu-cms.jpg)
