@@ -46,6 +46,9 @@ Marks are always whole numbers and they can be converted into grades using the f
 
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 
+![](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/advance%20requirments%20image.png
+
+
 ## Testing Stage 1
 
 The following tests should be carried out first without any coding:-
