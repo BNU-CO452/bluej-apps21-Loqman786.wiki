@@ -96,8 +96,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. The application has no user interface
+2. Convert modules to grades 
+3. The app can add multiple modules to a course
+4. The app is limited to only 15 credits
+5. You can link courses to students
