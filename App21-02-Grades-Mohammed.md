@@ -47,7 +47,7 @@ Marks are always whole numbers and they can be converted into grades using the f
 ![Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app213-grades/tests/app213-03.jpg)
 
 ![Advanced requirements image](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/advance%20requirments%20image.png)
-[Advanced requirements transcript](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/advance%20requirments%20image.png)
+[Advanced requirements transcript](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app212-grades/tests/advanced%20requirements%20text.txt)
 
 ## Testing Stage 1
 
