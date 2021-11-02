@@ -97,7 +97,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em>To be Added by the student</em>
 
 1. The application has no user interface
-2. Convert modules to grades 
+2. You can only add students with they have id's
 3. The app can add multiple modules to a course
 4. The app is limited to how many courses you can add
 5. Be able to duplicate codes better so that you can make your work easier
