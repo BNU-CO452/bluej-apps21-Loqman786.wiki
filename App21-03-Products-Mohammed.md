@@ -73,7 +73,7 @@ Test stage 3 of your app by:-
 <em>To be added by the student</em>
 
 "https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app213-products/tests/test1.txt"
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
+"https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app213-products/tests/test2.txt"    
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
