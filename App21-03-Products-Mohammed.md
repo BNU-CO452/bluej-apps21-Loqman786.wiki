@@ -81,8 +81,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Search for the better products
+2. Should have a budget for stock
+3. Compare products 
+4. Prices the products as some are a lot more expensive than others
+5. Have a system that changes products from buying price to selling price
