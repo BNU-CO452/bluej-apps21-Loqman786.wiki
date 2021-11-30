@@ -94,9 +94,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 11 | Re-stock Products | "re-stock", quantity = 1 | List of products re-stocked |  | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 6.txt]()   
-[Tests 7 to 11.txt]()   
+  
+[Tests 1 to 10.txt](https://github.com/BNU-CO452/bluej-apps21-Loqman786/blob/master/app214-stock/testing/test1.txt)   
 
 ## Evaluation (10  Marks)
 1. We could add a feature that could help the user to see how much each product would cost him to buy.
